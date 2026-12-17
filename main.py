@@ -3,6 +3,7 @@ import json
 import requests
 import urllib.parse
 import subprocess
+import sys
 from datetime import datetime
 from typing import Optional, Dict, Any
 from dotenv import load_dotenv
@@ -187,9 +188,9 @@ if __name__ == "__main__":
 
         # Chain the next scripts
         print("\n--- Starting Image Generation ---")
-        subprocess.run(["python", "generate_image.py"], check=True)
+        subprocess.run([sys.executable, "generate_image.py"], check=True)
         
         print("\n--- Sending to Discord ---")
-        subprocess.run(["python", "discord.py"], check=True)
+        subprocess.run([sys.executable, "discord.py"], check=True)
         
         print("\nWorkflow Complete!")

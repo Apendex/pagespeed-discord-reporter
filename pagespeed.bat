@@ -1,3 +1,4 @@
 @echo off
-cd /d "C:\path\to\your\project"
-"C:\path\to\your\project\.venv\Scripts\python.exe" "main.py"
+title PageSpeedReporter
+cd /d "c:\Users\Developer\Documents\Code\pagespeed-discord-reporter"
+".venv\Scripts\python.exe" "main.py" 2> error_log.txt
